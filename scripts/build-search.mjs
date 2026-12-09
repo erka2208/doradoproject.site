@@ -9,7 +9,9 @@ export function validateHomepageSpotify(items, homepage) {
       .map(([, href]) => new URL(href.replaceAll('&amp;', '&'), 'https://doradoproject.com/'));
     const spotify = links.find(url => url.origin === 'https://open.spotify.com' && /^\/(track|album)\/[A-Za-z0-9]{22}\/?$/.test(url.pathname));
     if (!spotify) continue;
-    const destinations = new Set(links.filter(url => url.origin === 'https://doradoproject.com' && url.pathname.endsWith('.html')).map(url => url.pathname));
+    // A featured video can link to an individual track inside an album card.
+    // Compare the album's listening link only with the album destination.
+    const destinations = new Set(links.filter(url => url.origin === 'https://doradoproject.com' && url.pathname.endsWith('.html') && !(spotify.pathname.startsWith('/album/') && /^\/albums\/[^/]+\/[^/]+\.html$/.test(url.pathname))).map(url => url.pathname));
     for (const path of destinations) {
       const item = items.find(item => item.url === path);
       if (!item?.spotify) failures.push(`${path}: missing Spotify link in search index (homepage: ${spotify.href}); check page sameAs metadata`);

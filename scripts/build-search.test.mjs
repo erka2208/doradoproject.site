@@ -31,6 +31,14 @@ test('checks album cards as well as singles', () => {
   assert.throws(() => validateHomepageSpotify([{ url: '/albums/example.html' }], album), /missing Spotify link/);
 });
 
+test('album cards can feature a video with its own track Spotify link', () => {
+  const albumSpotify = 'https://open.spotify.com/album/16BLrpg0fL6lovT0iH1gqS';
+  const albumCard = `<article><a href="/albums/the-press-won.html">Album</a><a href="${albumSpotify}">Spotify</a><a href="/albums/the-press-won/you-can-keep-the-sparks.html#music-video">Video</a></article>`;
+  const entries = [{ url: '/albums/the-press-won.html', spotify: albumSpotify }, { url: '/albums/the-press-won/you-can-keep-the-sparks.html', spotify: 'https://open.spotify.com/track/3X15pnIF2bj7Hp3DHk9Zr2' }];
+  assert.doesNotThrow(() => validateHomepageSpotify(entries, albumCard));
+  assert.throws(() => validateHomepageSpotify(entries.slice(1), albumCard), /missing Spotify link/);
+});
+
 test('generated CHAMONIX entry preserves the photo story and has the verified Spotify URL', async () => {
   const entries = JSON.parse(await readFile(new URL('../data/search-index.json', import.meta.url), 'utf8'));
   const matches = entries.filter(entry => entry.title === item.title);

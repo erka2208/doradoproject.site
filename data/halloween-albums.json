@@ -1965,9 +1965,9 @@
     "cardGenre": "Industrial Big Beat / Hardcore Breaks",
     "duration": "PT37M46S",
     "durationLabel": "37:46",
-    "status": "Submitted to streaming services",
-    "statusNote": "DistroKid has processed the album and is delivering it to streaming services.",
-    "trackStatusNote": "This instrumental is part of The Press Won, currently being delivered to streaming services.",
+    "status": "Now on Spotify",
+    "statusNote": "The complete album is now available on Spotify.",
+    "trackStatusNote": "This instrumental is part of The Press Won, now available on Spotify.",
     "hyperfollow": "https://distrokid.com/hyperfollow/doradoproject/the-press-won",
     "pageTitle": "The Press Won — Industrial Big Beat Album | Dorado Project",
     "metaDescription": "The Press Won by Dorado Project runs from heavy funk breaks and hard acid to breakcore, with a prepared-piano concerto and a gabber pipe-organ fugue. Explore all twelve tracks.",
@@ -1992,7 +1992,8 @@
         "imageAlt": "A greasy starter motor with a large flywheel",
         "artworkCaption": "Artwork for Cold Start Debt from The Press Won.",
         "duration": "PT3M19S",
-        "durationLabel": "3:19"
+        "durationLabel": "3:19",
+        "spotify": "https://open.spotify.com/track/4Hk4mihj28Rc6zSMuuTCff"
       },
       {
         "position": 2,
@@ -2008,7 +2009,8 @@
         "imageAlt": "A snapped steel pin with rough edges",
         "artworkCaption": "Artwork for Shear Pin from The Press Won.",
         "duration": "PT3M28S",
-        "durationLabel": "3:28"
+        "durationLabel": "3:28",
+        "spotify": "https://open.spotify.com/track/1RmDYgbP6l6O5NKOw4dT4G"
       },
       {
         "position": 3,
@@ -2024,7 +2026,8 @@
         "imageAlt": "A red needle on a worn industrial gauge",
         "artworkCaption": "Artwork for Redline Is a Suggestion from The Press Won.",
         "duration": "PT3M32S",
-        "durationLabel": "3:32"
+        "durationLabel": "3:32",
+        "spotify": "https://open.spotify.com/track/0kkEilBpCayyaEumf1F4JE"
       },
       {
         "position": 4,
@@ -2040,7 +2043,8 @@
         "imageAlt": "Scuffed grand piano keys and steel flakes",
         "artworkCaption": "Artwork for Bad Teeth Concerto from The Press Won.",
         "duration": "PT2M2S",
-        "durationLabel": "2:02"
+        "durationLabel": "2:02",
+        "spotify": "https://open.spotify.com/track/3IaEE9BHgijI126OjLdV2e"
       },
       {
         "position": 5,
@@ -2056,7 +2060,8 @@
         "imageAlt": "A hydraulic cylinder on a steel test bed",
         "artworkCaption": "Artwork for Pressure Test from The Press Won.",
         "duration": "PT4M3S",
-        "durationLabel": "4:03"
+        "durationLabel": "4:03",
+        "spotify": "https://open.spotify.com/track/6KGeRGIl1FNDrdXIRTRpSc"
       },
       {
         "position": 6,
@@ -2072,7 +2077,8 @@
         "imageAlt": "An industrial forklift wheel under a glint of amber light",
         "artworkCaption": "Artwork for Forklift Disco from The Press Won.",
         "duration": "PT2M24S",
-        "durationLabel": "2:24"
+        "durationLabel": "2:24",
+        "spotify": "https://open.spotify.com/track/0x9a2dHYks2zBHDqePocwt"
       },
       {
         "position": 7,
@@ -2088,7 +2094,8 @@
         "imageAlt": "A damaged roller bearing on a dark bench",
         "artworkCaption": "Artwork for Bad Bearing from The Press Won.",
         "duration": "PT3M59S",
-        "durationLabel": "3:59"
+        "durationLabel": "3:59",
+        "spotify": "https://open.spotify.com/track/6a3yUV53CheciLGtv0FQHU"
       },
       {
         "position": 8,
@@ -2104,7 +2111,8 @@
         "imageAlt": "Church organ pipes lit from one side in orange",
         "artworkCaption": "Artwork for The Organ Failed Inspection from The Press Won.",
         "duration": "PT3M13S",
-        "durationLabel": "3:13"
+        "durationLabel": "3:13",
+        "spotify": "https://open.spotify.com/track/4qEJzWF59IYLZEfhIrKnuT"
       },
       {
         "position": 9,
@@ -2122,7 +2130,8 @@
         "imageAlt": "A grinding disc throwing diagonal orange sparks",
         "artworkCaption": "Artwork for You Can Keep the Sparks from The Press Won.",
         "duration": "PT2M45S",
-        "durationLabel": "2:45"
+        "durationLabel": "2:45",
+        "spotify": "https://open.spotify.com/track/3X15pnIF2bj7Hp3DHk9Zr2"
       },
       {
         "position": 10,
@@ -2138,7 +2147,8 @@
         "imageAlt": "Interlocking sharp steel gear teeth",
         "artworkCaption": "Artwork for Dog Teeth from The Press Won.",
         "duration": "PT3M3S",
-        "durationLabel": "3:03"
+        "durationLabel": "3:03",
+        "spotify": "https://open.spotify.com/track/1DNTbIVgtafrHGHefNTvDY"
       },
       {
         "position": 11,
@@ -2154,7 +2164,8 @@
         "imageAlt": "A jagged freshly cut sheet-metal edge",
         "artworkCaption": "Artwork for No Clean Edges from The Press Won.",
         "duration": "PT2M34S",
-        "durationLabel": "2:34"
+        "durationLabel": "2:34",
+        "spotify": "https://open.spotify.com/track/1CFQNhihfoz7n95sEVzMfe"
       },
       {
         "position": 12,
@@ -2170,9 +2181,11 @@
         "imageAlt": "A black forging press flattening a glowing steel billet",
         "artworkCaption": "Artwork for The Press Won from The Press Won.",
         "duration": "PT3M19S",
-        "durationLabel": "3:19"
+        "durationLabel": "3:19",
+        "spotify": "https://open.spotify.com/track/3i3ylCAxvQnUgjh4lQDCFs"
       }
-    ]
+    ],
+    "spotify": "https://open.spotify.com/album/16BLrpg0fL6lovT0iH1gqS"
   },
   {
     "title": "Please Rewind the Night",
