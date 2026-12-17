@@ -1,6 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFile } from 'node:fs/promises';
+import { readFile, writeFile, mkdir, mkdtemp, rm } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { pathToFileURL } from 'node:url';
 import { validateHomepageSpotify } from './build-search.mjs';
 
 const spotify = 'https://open.spotify.com/track/76GIGuqKAEbLPikUncWRsE';
@@ -106,4 +109,40 @@ test('track genre handling supports strings, whitespace, duplicates and missing 
   assert.deepEqual(trackGenres({ genre: 'Electronic' }, { genre: 'Acid house' }), ['Electronic', 'Acid house']);
   assert.deepEqual(trackGenres({ genre: ['Electronic'] }, { theme: 'A scene in the forest' }), ['Electronic']);
   assert.deepEqual(trackGenres({}, {}), []);
+});
+
+test('regenerating a listening album preserves its player and uses current catalogue tracks', async () => {
+  const { buildAlbums } = await import('./build-albums.mjs');
+  const source = new URL('../', import.meta.url);
+  const albums = JSON.parse(await readFile(new URL('data/halloween-albums.json', source), 'utf8'));
+  const album = albums.find(a => a.slug === 'sun-on-the-dash');
+  assert.ok(album?.pageTemplate, 'listening album must be registered in the source catalogue');
+  album.tracks[0].title = 'Updated catalogue title';
+  album.tracks[0].audioUrl = 'https://example.com/updated-recording.mp3';
+  album.tracks[0].durationSeconds = 123.25;
+  const temporary = await mkdtemp(join(tmpdir(), 'dorado-album-'));
+  const root = pathToFileURL(`${temporary}/`);
+  try {
+    await mkdir(new URL('data/album-templates/', root), { recursive: true });
+    await writeFile(new URL('data/halloween-albums.json', root), JSON.stringify(albums));
+    await writeFile(new URL(album.pageTemplate, root), await readFile(new URL(album.pageTemplate, source)));
+    const { files } = await buildAlbums(root);
+    const html = files.get('albums/sun-on-the-dash.html');
+    const player = JSON.parse(html.match(/<script id="album-data" type="application\/json">([\s\S]*?)<\/script>/)[1]);
+    const graph = JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1])['@graph'];
+    assert.equal(player.length, 11);
+    assert.equal(player[0].title, album.tracks[0].title);
+    assert.equal(player[0].stream_url, album.tracks[0].audioUrl);
+    assert.equal(player[0].duration, 123.25);
+    assert.equal(graph.find(n => n['@type'] === 'MusicAlbum').track.itemListElement[0].item.name, album.tracks[0].title);
+    for (const track of album.tracks) {
+      const path = `albums/${album.slug}/${track.slug}.html`;
+      assert.ok(html.includes(`href="/${path}"`), `missing crawlable link: ${path}`);
+      assert.ok(files.has(path), `missing generated track page: ${path}`);
+    }
+    assert.ok(html.includes('<audio id="audio" controls preload="none"'), 'regeneration must preserve the listening player');
+    assert.ok(!html.includes('{{ALBUM_'), 'template markers must all be rendered');
+  } finally {
+    await rm(temporary, { recursive: true, force: true });
+  }
 });

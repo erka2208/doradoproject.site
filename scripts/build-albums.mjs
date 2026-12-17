@@ -140,6 +140,24 @@ ${a.relatedRelease ? `    <section class="more-music"><h2>${esc(a.relatedRelease
     ${other ? `<section class="more-music"><h2>${isHalloween ? 'Explore the other Halloween album' : 'More Dorado Project albums'}</h2><p>${esc(other.description)}</p><a class="button button-secondary notranslate" translate="no" href="/${albumPath(other)}">${esc(other.title)} →</a></section>` : ''}`;
     files.set(ap, page({ title: a.pageTitle || `${a.title} — ${isHalloween ? 'Halloween Album | ' : ''}Dorado Project`, description: a.metaDescription || (!isHalloween ? a.description : a.slug.includes('dark-forest') ? 'Explore 19 Halloween tracks by Dorado Project: haunted forest ambience, bat caves, witches, water and moonlit graves. Full tracklist and individual track pages.' : 'Explore 17 Halloween horror tracks by Dorado Project: haunted circus, creepy dollhouse, werewolves, monsters and adult horror. Full tracklist and track artwork.'), path: ap, image: a.image, alt: a.imageAlt, type: 'music.album', graph: [artist, albumSchema(a), breadcrumbs([['Home', ''], [sectionName, isHalloween ? 'halloween.html' : '#albums'], [a.title, ap]])], content }));
 
+    // Keep bespoke listening layouts in source templates, while album metadata,
+    // audio selections and crawlable track links still come from the catalogue.
+    if (a.pageTemplate) {
+      if (!/^data\/album-templates\/[a-z0-9-]+\.html$/.test(a.pageTemplate)) throw new Error(`Invalid album template path: ${a.pageTemplate}`);
+      let template = await readFile(new URL(a.pageTemplate, root), 'utf8');
+      const substitutions = {
+        ALBUM_STRUCTURED_DATA: json({ '@context': 'https://schema.org', '@graph': [artist, albumSchema(a), breadcrumbs([['Home', ''], [sectionName, isHalloween ? 'halloween.html' : '#albums'], [a.title, ap]])] }),
+        ALBUM_PLAYER_TRACKS: json(a.tracks.map(t => ({ number: t.position, title: t.title, duration: t.durationSeconds, stream_url: t.audioUrl, share_url: t.songer }))),
+        ALBUM_TRACK_LINKS: a.tracks.map(t => `<li><a href="/${trackPath(a, t)}">${esc(t.title)}</a></li>`).join('\n')
+      };
+      for (const [name, value] of Object.entries(substitutions)) {
+        const token = `{{${name}}}`;
+        if (!template.includes(token)) throw new Error(`${a.pageTemplate}: missing ${token}`);
+        template = template.replaceAll(token, value);
+      }
+      files.set(ap, template);
+    }
+
     for (const t of a.tracks) {
       const tp = trackPath(a, t);
       const versions = t.baseTitle ? a.tracks.filter((v) => v.baseTitle === t.baseTitle && v.slug !== t.slug) : [];

@@ -2410,5 +2410,271 @@
         "durationLabel": "3:13"
       }
     ]
+  },
+  {
+    "title": "Sun on the Dash",
+    "slug": "sun-on-the-dash",
+    "catalogueDate": "2026-12-17",
+    "category": "blues-rock",
+    "image": "assets/albums/sun-on-the-dash/cover.webp",
+    "imageAlt": "A sun-warmed convertible by the coast, with a folded map, sunglasses and peaches on a worn leather seat",
+    "description": "Eleven roadtrip songs with raw blues vocals, warm organ, rock-’n’-roll swing and coastal soul. Forty-three minutes for taking the long way home.",
+    "genre": [
+      "Blues rock",
+      "Soul",
+      "Rhythm and blues"
+    ],
+    "genreLabel": "Roadhouse Blues / Soul / Rock ’n’ Roll",
+    "cardGenre": "Roadhouse Blues / Soul / Rock ’n’ Roll",
+    "language": "en",
+    "status": "Submitted to streaming services · Available soon",
+    "statusNote": "The album has been submitted to DistroKid and is being processed for 22 streaming platforms and stores. Listen here while streaming links are on their way.",
+    "trackStatusNote": "Submitted to streaming services as part of Sun on the Dash. The direct Spotify link will be added when confirmed live.",
+    "hyperfollow": "https://distrokid.com/hyperfollow/doradoproject/sun-on-the-dash",
+    "pageTitle": "Sun on the Dash — Roadhouse Blues & Soul Album | Dorado Project",
+    "metaDescription": "Eleven original roadtrip songs: raw blues vocals, warm organ, rock-’n’-roll swing and coastal soul. Listen to Sun on the Dash by Dorado Project.",
+    "pageTemplate": "data/album-templates/sun-on-the-dash.html",
+    "storyTitle": "Take the long way home",
+    "story": [
+      "A free day on the road connects eleven scenes, from the first sunshine on the dashboard to an evening detour through the fields.",
+      "The creative direction brings together roadhouse blues, vintage soul, rock-’n’-roll harmonies and room for contrasting instruments.",
+      "Created with AI tools under the direction of Rutger Kussendrager."
+    ],
+    "duration": "PT2595.948665S",
+    "durationLabel": "43:16",
+    "showTrackDurations": true,
+    "tracks": [
+      {
+        "position": 1,
+        "title": "Sun on the Dash",
+        "slug": "sun-on-the-dash",
+        "theme": "Roadhouse blues",
+        "genre": [
+          "Roadhouse blues"
+        ],
+        "description": "Sun on the Dash by Dorado Project, from Sun on the Dash. A folded map, coffee left on a garden wall and an open passenger window mark the beginning of a day without a deadline.",
+        "story": "A folded map, coffee left on a garden wall and an open passenger window mark the beginning of a day without a deadline.",
+        "creativeDirection": "The production brief calls for roadhouse blues, 112 BPM, Hammond organ, tube guitar, acoustic drums. The album voice direction is a gravelly warm male baritone with short high backing harmonies.",
+        "scene": "A folded map, coffee left on a garden wall and an open passenger window mark the beginning of a day without a deadline.",
+        "image": "assets/albums/sun-on-the-dash/cover.webp",
+        "imageAlt": "Sun on the Dash album cover by Dorado Project, accompanying Sun on the Dash",
+        "artworkCaption": "The Sun on the Dash album cover accompanies this track.",
+        "duration": "PT218.453515S",
+        "durationSeconds": 218.453515,
+        "durationLabel": "3:38",
+        "songer": "https://songer.co/song/xfhrfm256oovqngjoeg8lv59",
+        "audioUrl": "https://cdn2.songer.co/audio/fd83aa538410856e111832c924c62d010f13bb078e88ac3324cd4d44b81f4b34/song/7FtoRJQRN0X7go5eGP7vfdVnaKm9MxKWmkwyfH7i.mp3"
+      },
+      {
+        "position": 2,
+        "title": "One More Bend",
+        "slug": "one-more-bend",
+        "theme": "Blues rock",
+        "genre": [
+          "Blues rock"
+        ],
+        "description": "One More Bend by Dorado Project, from Sun on the Dash. A wrong turn leads past the same church and into a village wedding. Getting lost becomes part of the holiday.",
+        "story": "A wrong turn leads past the same church and into a village wedding. Getting lost becomes part of the holiday.",
+        "creativeDirection": "The production brief calls for rolling blues rock, 124 BPM, Wurlitzer piano, tremolo guitar, tenor saxophone, tambourine. The album voice direction is a gravelly warm male baritone with short high backing harmonies.",
+        "scene": "A wrong turn leads past the same church and into a village wedding. Getting lost becomes part of the holiday.",
+        "image": "assets/albums/sun-on-the-dash/cover.webp",
+        "imageAlt": "Sun on the Dash album cover by Dorado Project, accompanying One More Bend",
+        "artworkCaption": "The Sun on the Dash album cover accompanies this track.",
+        "duration": "PT256.733515S",
+        "durationSeconds": 256.733515,
+        "durationLabel": "4:16",
+        "songer": "https://songer.co/song/c91cbhagc86w4lkuf60xi4tf",
+        "audioUrl": "https://cdn2.songer.co/audio/fd83aa538410856e111832c924c62d010f13bb078e88ac3324cd4d44b81f4b34/song/H7aG7s5L3P1VeAVe6al31I6RUt7oYIizdbTAFM6W.mp3"
+      },
+      {
+        "position": 3,
+        "title": "Salt on Your Shoulder",
+        "slug": "salt-on-your-shoulder",
+        "theme": "Coastal soul blues",
+        "genre": [
+          "Coastal soul blues"
+        ],
+        "description": "Salt on Your Shoulder by Dorado Project, from Sun on the Dash. Two peaches, cold sea water and a watch left beside a yellow shirt turn a small coastal stop into a moment of rest.",
+        "story": "Two peaches, cold sea water and a watch left beside a yellow shirt turn a small coastal stop into a moment of rest.",
+        "creativeDirection": "The production brief calls for slow coastal soul blues, 78 BPM, brushed drums, Rhodes electric piano, clean spring reverb guitar, upright bass, flugelhorn, congas. The album voice direction is a gravelly warm male baritone with short high backing harmonies.",
+        "scene": "Two peaches, cold sea water and a watch left beside a yellow shirt turn a small coastal stop into a moment of rest.",
+        "image": "assets/albums/sun-on-the-dash/cover.webp",
+        "imageAlt": "Sun on the Dash album cover by Dorado Project, accompanying Salt on Your Shoulder",
+        "artworkCaption": "The Sun on the Dash album cover accompanies this track.",
+        "duration": "PT264.533515S",
+        "durationSeconds": 264.533515,
+        "durationLabel": "4:24",
+        "songer": "https://songer.co/song/jnbod13s0cizrlzl7oak4n5k",
+        "audioUrl": "https://cdn2.songer.co/audio/fd83aa538410856e111832c924c62d010f13bb078e88ac3324cd4d44b81f4b34/song/mSqp6NxYOirAKSqT5m2ph3fqrlxpQxVhNE2yCHbP.mp3"
+      },
+      {
+        "position": 4,
+        "title": "Cheap Sunglasses, Good Company",
+        "slug": "cheap-sunglasses-good-company",
+        "theme": "Rhythm and blues",
+        "genre": [
+          "Rhythm and blues"
+        ],
+        "description": "Cheap Sunglasses, Good Company by Dorado Project, from Sun on the Dash. Inexpensive sunglasses, an ill-fitting hat and lunch at a roadside cafe make a day feel richer than its budget.",
+        "story": "Inexpensive sunglasses, an ill-fitting hat and lunch at a roadside cafe make a day feel richer than its budget.",
+        "creativeDirection": "The production brief calls for 1950s rhythm and blues, 138 BPM shuffle, boogie woogie acoustic piano, baritone sax, trumpet, upright slap bass, handclaps, playful doo wop backing trio. The album voice direction is a gravelly warm male baritone with short high backing harmonies.",
+        "scene": "Inexpensive sunglasses, an ill-fitting hat and lunch at a roadside cafe make a day feel richer than its budget.",
+        "image": "assets/albums/sun-on-the-dash/cover.webp",
+        "imageAlt": "Sun on the Dash album cover by Dorado Project, accompanying Cheap Sunglasses, Good Company",
+        "artworkCaption": "The Sun on the Dash album cover accompanies this track.",
+        "duration": "PT187.133515S",
+        "durationSeconds": 187.133515,
+        "durationLabel": "3:07",
+        "songer": "https://songer.co/song/l12edh8q96esaropaz8lpn6u",
+        "audioUrl": "https://cdn2.songer.co/audio/fd83aa538410856e111832c924c62d010f13bb078e88ac3324cd4d44b81f4b34/song/K8IbwHCsNVppq60GuQga192E4tj1UCg83qPy1yab.mp3"
+      },
+      {
+        "position": 5,
+        "title": "The Fan Above the Bar",
+        "slug": "the-fan-above-the-bar",
+        "theme": "Psychedelic blues",
+        "genre": [
+          "Psychedelic blues"
+        ],
+        "description": "The Fan Above the Bar by Dorado Project, from Sun on the Dash. A wobbling table, a sleeping dog and the knock of a ceiling fan make a roadside bar feel pleasantly outside ordinary time.",
+        "story": "A wobbling table, a sleeping dog and the knock of a ceiling fan make a roadside bar feel pleasantly outside ordinary time.",
+        "creativeDirection": "The production brief calls for hypnotic psychedelic roadhouse blues, 96 BPM, minor key, Vox combo organ, slide guitar, harmonica, rimshot drums, bass ostinato, spacious instrumental exchanges. The album voice direction is a gravelly warm male baritone with short high backing harmonies.",
+        "scene": "A wobbling table, a sleeping dog and the knock of a ceiling fan make a roadside bar feel pleasantly outside ordinary time.",
+        "image": "assets/albums/sun-on-the-dash/cover.webp",
+        "imageAlt": "Sun on the Dash album cover by Dorado Project, accompanying The Fan Above the Bar",
+        "artworkCaption": "The Sun on the Dash album cover accompanies this track.",
+        "duration": "PT256.053515S",
+        "durationSeconds": 256.053515,
+        "durationLabel": "4:16",
+        "songer": "https://songer.co/song/c7vyx59vappw63yhvbkq60wr",
+        "audioUrl": "https://cdn2.songer.co/audio/fd83aa538410856e111832c924c62d010f13bb078e88ac3324cd4d44b81f4b34/song/BCjvvCk3V2JywO1ikd1i9nAQeVIUbs0z5gKeOvYW.mp3"
+      },
+      {
+        "position": 6,
+        "title": "Let the Good Road Roll",
+        "slug": "let-the-good-road-roll",
+        "theme": "Swamp blues",
+        "genre": [
+          "Swamp blues"
+        ],
+        "description": "Let the Good Road Roll by Dorado Project, from Sun on the Dash. An unexpected engine problem leads to an act of kindness and an invitation to stay for a local band.",
+        "story": "An unexpected engine problem leads to an act of kindness and an invitation to stay for a local band.",
+        "creativeDirection": "The production brief calls for swamp blues shuffle, 118 BPM, bottleneck slide resonator guitar, amplified harmonica, Hammond, electric bass, cowbell, muscular acoustic drums. The album voice direction is a gravelly warm male baritone with short high backing harmonies.",
+        "scene": "An unexpected engine problem leads to an act of kindness and an invitation to stay for a local band.",
+        "image": "assets/albums/sun-on-the-dash/cover.webp",
+        "imageAlt": "Sun on the Dash album cover by Dorado Project, accompanying Let the Good Road Roll",
+        "artworkCaption": "The Sun on the Dash album cover accompanies this track.",
+        "duration": "PT228.413515S",
+        "durationSeconds": 228.413515,
+        "durationLabel": "3:48",
+        "songer": "https://songer.co/song/umvongs4lpdj87ntkr5yfd6q",
+        "audioUrl": "https://cdn2.songer.co/audio/fd83aa538410856e111832c924c62d010f13bb078e88ac3324cd4d44b81f4b34/song/5G7m3fBtDnDHsaeWebFlVqdPI1He57ZCTw2PCe6d.mp3"
+      },
+      {
+        "position": 7,
+        "title": "Paper Map",
+        "slug": "paper-map",
+        "theme": "Acoustic blues",
+        "genre": [
+          "Acoustic blues"
+        ],
+        "description": "Paper Map by Dorado Project, from Sun on the Dash. A father’s marks on an old paper map guide a couple back to a lake, where memory and quiet company share the afternoon.",
+        "story": "A father’s marks on an old paper map guide a couple back to a lake, where memory and quiet company share the afternoon.",
+        "creativeDirection": "The production brief calls for intimate acoustic blues soul ballad, 72 BPM, fingerpicked steel string guitar, upright bass, brushed snare, accordion, cello, warm sparse arrangement. The album voice direction is a gravelly warm male baritone with short high backing harmonies.",
+        "scene": "A father’s marks on an old paper map guide a couple back to a lake, where memory and quiet company share the afternoon.",
+        "image": "assets/albums/sun-on-the-dash/cover.webp",
+        "imageAlt": "Sun on the Dash album cover by Dorado Project, accompanying Paper Map",
+        "artworkCaption": "The Sun on the Dash album cover accompanies this track.",
+        "duration": "PT197.573515S",
+        "durationSeconds": 197.573515,
+        "durationLabel": "3:17",
+        "songer": "https://songer.co/song/j1ncec9oo1hvqs4i0prtrarl",
+        "audioUrl": "https://cdn2.songer.co/audio/fd83aa538410856e111832c924c62d010f13bb078e88ac3324cd4d44b81f4b34/song/XDQ0p8cfioOihV77xJ7c7EC0vcAfqoCLHSBVckDn.mp3"
+      },
+      {
+        "position": 8,
+        "title": "No Roof, No Hurry",
+        "slug": "no-roof-no-hurry",
+        "theme": "Vintage soul rock",
+        "genre": [
+          "Vintage soul rock"
+        ],
+        "description": "No Roof, No Hurry by Dorado Project, from Sun on the Dash. A red light, a kiss in the mirror and strangers joining a chorus turn an ordinary junction into a small celebration.",
+        "story": "A red light, a kiss in the mirror and strangers joining a chorus turn an ordinary junction into a small celebration.",
+        "creativeDirection": "The production brief calls for buoyant vintage soul rock, 126 BPM, jangling electric guitar, Hammond, piano, tambourine, trumpet and tenor sax horn stabs, live handclaps, catchy doo wop falsetto backing hooks. The album voice direction is a gravelly warm male baritone with short high backing harmonies.",
+        "scene": "A red light, a kiss in the mirror and strangers joining a chorus turn an ordinary junction into a small celebration.",
+        "image": "assets/albums/sun-on-the-dash/cover.webp",
+        "imageAlt": "Sun on the Dash album cover by Dorado Project, accompanying No Roof, No Hurry",
+        "artworkCaption": "The Sun on the Dash album cover accompanies this track.",
+        "duration": "PT207.573515S",
+        "durationSeconds": 207.573515,
+        "durationLabel": "3:27",
+        "songer": "https://songer.co/song/oh3y0ttpinwjf6e6fg1w78ae",
+        "audioUrl": "https://cdn2.songer.co/audio/fd83aa538410856e111832c924c62d010f13bb078e88ac3324cd4d44b81f4b34/song/DIlgpwNxYPWsXVyyDfxZIjvvhPG0W4zEISaVvcaV.mp3"
+      },
+      {
+        "position": 9,
+        "title": "Peaches in a Paper Bag",
+        "slug": "peaches-in-a-paper-bag",
+        "theme": "Latin blues",
+        "genre": [
+          "Latin blues"
+        ],
+        "description": "Peaches in a Paper Bag by Dorado Project, from Sun on the Dash. Peaches from a harbour market become a shared meal on a stone wall, with the last bus leaving without either traveller.",
+        "story": "Peaches from a harbour market become a shared meal on a stone wall, with the last bus leaving without either traveller.",
+        "creativeDirection": "The production brief calls for Latin blues soul, 104 BPM, lightly swung rumba, nylon guitar, Hammond, congas, bongos, guiro, warm electric bass, muted trumpet, acoustic drum kit. The album voice direction is a gravelly warm male baritone with short high backing harmonies.",
+        "scene": "Peaches from a harbour market become a shared meal on a stone wall, with the last bus leaving without either traveller.",
+        "image": "assets/albums/sun-on-the-dash/cover.webp",
+        "imageAlt": "Sun on the Dash album cover by Dorado Project, accompanying Peaches in a Paper Bag",
+        "artworkCaption": "The Sun on the Dash album cover accompanies this track.",
+        "duration": "PT248.413515S",
+        "durationSeconds": 248.413515,
+        "durationLabel": "4:08",
+        "songer": "https://songer.co/song/mou4efijg48yxzpqe474bcc1",
+        "audioUrl": "https://cdn2.songer.co/audio/fd83aa538410856e111832c924c62d010f13bb078e88ac3324cd4d44b81f4b34/song/2WTm5Jyp0c5WGihJM9fknN2cNNPA0aDhCEKZnp6x.mp3"
+      },
+      {
+        "position": 10,
+        "title": "Last Table in the Sun",
+        "slug": "last-table-in-the-sun",
+        "theme": "Soul blues",
+        "genre": [
+          "Soul blues"
+        ],
+        "description": "Last Table in the Sun by Dorado Project, from Sun on the Dash. At the final sunny table outside a cafe, two people put down a phone and make time for the conversation they have missed.",
+        "story": "At the final sunny table outside a cafe, two people put down a phone and make time for the conversation they have missed.",
+        "creativeDirection": "The production brief calls for slow burning vintage soul blues, 84 BPM in 6/8, warm Hammond, grand piano, clean electric guitar, tenor saxophone, real string quartet sparingly, acoustic drums. The album voice direction is a gravelly warm male baritone with short high backing harmonies.",
+        "scene": "At the final sunny table outside a cafe, two people put down a phone and make time for the conversation they have missed.",
+        "image": "assets/albums/sun-on-the-dash/cover.webp",
+        "imageAlt": "Sun on the Dash album cover by Dorado Project, accompanying Last Table in the Sun",
+        "artworkCaption": "The Sun on the Dash album cover accompanies this track.",
+        "duration": "PT238.493515S",
+        "durationSeconds": 238.493515,
+        "durationLabel": "3:58",
+        "songer": "https://songer.co/song/uu1deyy943sc2o0otc6khb3x",
+        "audioUrl": "https://cdn2.songer.co/audio/fd83aa538410856e111832c924c62d010f13bb078e88ac3324cd4d44b81f4b34/song/7Rc32GhZ5STzd8UMYYBRN1cVoHqbhZmQNMqNSedP.mp3"
+      },
+      {
+        "position": 11,
+        "title": "Take the Long Way Home",
+        "slug": "take-the-long-way-home",
+        "theme": "Psychedelic blues rock",
+        "genre": [
+          "Psychedelic blues rock"
+        ],
+        "description": "Take the Long Way Home by Dorado Project, from Sun on the Dash. Evening fields, warm roads and the day’s small encounters return in a closing request to take one more detour home.",
+        "story": "Evening fields, warm roads and the day’s small encounters return in a closing request to take one more detour home.",
+        "creativeDirection": "The production brief calls for extended psychedelic blues rock finale, 100 BPM, live band, Hammond and Vox organ, tremolo guitar, bottleneck slide, deep electric bass, toms, tenor sax, harmonica, six minute dynamic journey, long instrumental middle, warm natural sound. The album voice direction is a gravelly warm male baritone with short high backing harmonies.",
+        "scene": "Evening fields, warm roads and the day’s small encounters return in a closing request to take one more detour home.",
+        "image": "assets/albums/sun-on-the-dash/cover.webp",
+        "imageAlt": "Sun on the Dash album cover by Dorado Project, accompanying Take the Long Way Home",
+        "artworkCaption": "The Sun on the Dash album cover accompanies this track.",
+        "duration": "PT292.573515S",
+        "durationSeconds": 292.573515,
+        "durationLabel": "4:52",
+        "songer": "https://songer.co/song/g13l54slqgz4ng26rcc7z9md",
+        "audioUrl": "https://cdn2.songer.co/audio/fd83aa538410856e111832c924c62d010f13bb078e88ac3324cd4d44b81f4b34/song/Itc5MbaisVXqw2jIspDHKsnjHYxfUZm2aVkzjnDW.mp3"
+      }
+    ]
   }
 ]
