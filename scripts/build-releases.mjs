@@ -2,6 +2,7 @@ import { readFile, writeFile, readdir, mkdir } from 'node:fs/promises';
 import { join } from 'node:path';
 import { buildAlbums, musicVideo } from './build-albums.mjs';
 import { privacyFooter, privacyScript, privacyStyle } from './privacy-footer.mjs';
+import { syncReleaseVideo } from './sync-release-video.mjs';
 
 const root = new URL('../', import.meta.url);
 const origin = 'https://doradoproject.com/';
@@ -29,6 +30,7 @@ let home = current.replace(cardRE, (whole, id, body) => {
   const spotify = body.match(/href="(https:\/\/open\.spotify\.com\/track\/[^"]+)"/)?.[1];
   if (!slug || !title || !description || !image || slug === 'chamonix-2712') return whole;
   if (releases.some((r) => r.slug === slug)) throw new Error(`Duplicate release slug: ${slug}`);
+  body = syncReleaseVideo(body, slug, details[slug]);
   const sourceSchema = (homeSchema['@graph'] || []).find((item) => item['@id'] === `${origin}#${slug}` || item['@id'] === `${origin}releases/${slug}.html#recording`);
   releases.push({ slug, title, description, image, genre, status, spotify, language: sourceSchema?.inLanguage });
   const detail = `<a class="release-detail-link" href="releases/${slug}.html" aria-label="${escape(title)} — meer over dit nummer">${/^(Een|De|Drie|Het)\b/i.test(description) ? 'Meer over dit nummer' : 'Discover the track'} →</a>`;
