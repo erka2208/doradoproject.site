@@ -102,7 +102,7 @@ for (const release of releases) {
 }
 
 const basePages = ['index.html', 'chamonix.html'];
-const urls = [...basePages, ...releases.map((r) => `releases/${r.slug}.html`), ...albumBuild.files.keys()];
+const urls = [...basePages, ...releases.map((r) => `releases/${r.slug}.html`), ...new Set(['albums/the-last-night-on-earth.html', ...albumBuild.files.keys()])];
 const dateFor = async (file) => {
   const url = file === 'index.html' ? origin : origin + file;
   let existing;
