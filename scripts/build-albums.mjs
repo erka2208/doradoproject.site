@@ -75,7 +75,7 @@ function page({ title, description, path, image, alt, type, graph, content }) {
   </header>
   <main class="release-main">${content}</main>
   <footer><span>© Dorado Project</span>${privacyFooter()}<a href="/">doradoproject.com</a></footer>
-  ${privacyScript}
+  ${privacyScript}<script src="/listen.js?v=20261231" defer></script>
 </body>
 </html>
 `;
